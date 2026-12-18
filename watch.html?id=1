@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Me st the zoo - DidoVids</title>
+  <title>Me at the zoo - DidoVids</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
     body { background: #f4f5f7; color: #1f2328; }
@@ -37,7 +37,7 @@
     <div>
       <div class="player-box">
         <video controls poster="https://placeholder.com">
-          <source src="sample.mp4" type="video/mp4">
+          <source src="https://m.youtube.com/watch?v=jNQXAC9IVRw">
           Your browser does not support HTML5 video.
         </video>
       </div>
@@ -59,17 +59,6 @@
         </p>
       </div>
     </div>
-
-    <aside class="sidebar">
-      <h3>Up Next</h3>
-      <a href="watch.html?v=2" class="up-next-item">
-        <img src="https://placeholder.com" alt="Thumb">
-        <div>
-          <div class="up-next-title">Building a Custom Engine in 48 Hours</div>
-          <div class="up-next-meta">PixelForge &bull; 89 views</div>
-        </div>
-      </a>
-    </aside>
   </div>
 
 </body>
