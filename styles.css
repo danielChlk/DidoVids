@@ -1,0 +1,21 @@
+body {
+  font-family:verdana;
+  background-color:lightgray;
+}
+
+.flex {
+  display:flex;
+  gap:15px
+}
+
+.announcement {
+  background-color:blue;
+  width:60%;
+  height:25%;
+}
+
+.error {
+  background-color:red;
+  width:60%;
+  height:25%;
+}
